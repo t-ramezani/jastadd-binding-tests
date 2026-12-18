@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the version of the research artifact you used."
+type: software
+title: "Research artifact for Shortest Distinguishing Tests for Attribute Bindings in JastAdd Monitors"
+authors:
+  - family-names: Ramezanifarkhani
+    given-names: Toktam
+    orcid: "https://orcid.org/0000-0003-4123-4340"
+version: "1.0.0"
+date-released: 2026-12-18
+url: "https://github.com/t-ramezani/jastadd-binding-tests/releases/tag/v1.0.0"
+repository-code: "https://github.com/t-ramezani/jastadd-binding-tests"
+license-url: "https://github.com/t-ramezani/jastadd-binding-tests/blob/v1.0.0/LICENSE.txt"
+keywords:
+  - JastAdd
+  - software testing
+  - attribute grammars
+  - fault diagnosis
+  - Lean
